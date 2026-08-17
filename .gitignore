@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Scratch & Temporary Test Files
+scratch/
+*.log
+
+# Environment & Secrets
+.env*
+*.local
+*.pem
+*.key
+
+# OS Generated
+.DS_Store
+Thumbs.db

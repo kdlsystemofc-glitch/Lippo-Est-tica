@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <circle cx="50" cy="50" r="50" fill="#062226"/>
+  <circle cx="50" cy="50" r="4.5" fill="#008C99"/>
+  <path d="M50 45.5C47.5 35 52.5 35 50 45.5Z" stroke="#008C99" stroke-width="2"/>
+  <path d="M50 54.5C47.5 65 52.5 65 50 54.5Z" stroke="#008C99" stroke-width="2"/>
+  <path d="M45.5 50C35 47.5 35 52.5 45.5 50Z" stroke="#008C99" stroke-width="2"/>
+  <path d="M54.5 50C65 47.5 65 52.5 54.5 50Z" stroke="#008C99" stroke-width="2"/>
+  <path d="M50 20 C42 34 58 34 50 20 Z" stroke="#008C99" stroke-width="2"/>
+  <path d="M50 80 C42 66 58 66 50 80 Z" stroke="#008C99" stroke-width="2"/>
+  <path d="M20 50 C34 42 34 58 20 50 Z" stroke="#008C99" stroke-width="2"/>
+  <path d="M80 50 C66 42 66 58 80 50 Z" stroke="#008C99" stroke-width="2"/>
+  <path d="M28.8 28.8 C40 38 48 30 28.8 28.8 Z" stroke="#008C99" stroke-width="2"/>
+  <path d="M71.2 71.2 C60 62 52 70 71.2 71.2 Z" stroke="#008C99" stroke-width="2"/>
+  <path d="M28.8 71.2 C38 60 30 52 28.8 71.2 Z" stroke="#008C99" stroke-width="2"/>
+  <path d="M71.2 28.8 C62 40 70 48 71.2 28.8 Z" stroke="#008C99" stroke-width="2"/>
+  <circle cx="50" cy="50" r="44" stroke="#008C99" stroke-width="1.5" stroke-dasharray="2 4" opacity="0.5"/>
+</svg>
